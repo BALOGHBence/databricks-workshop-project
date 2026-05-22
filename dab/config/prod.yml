@@ -1,0 +1,6 @@
+targets:
+  prod:
+    presets:
+      name_prefix: "[prod] "
+    variables:
+      schema: prod

@@ -1,0 +1,5 @@
+variables:
+  catalog:
+    default: workshop
+  schema:
+    default: dev

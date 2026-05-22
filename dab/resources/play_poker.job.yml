@@ -1,0 +1,16 @@
+resources:
+  jobs:
+    run_poker:
+      name: run_poker
+      tasks:
+        - task_key: play_poker
+          notebook_task:
+            notebook_path: ../../notebooks/play_poker.ipynb
+            base_parameters:
+              catalog: ${var.catalog}
+              schema: ${var.schema}
+              run_id: "{{task.run_id}}"
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED

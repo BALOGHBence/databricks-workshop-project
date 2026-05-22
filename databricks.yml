@@ -5,8 +5,7 @@ bundle:
   uuid: 3bbff5e9-5048-4225-94a8-ee378c87222
 
 include:
-  - resources/*.yml
-  - resources/*/*.yml
+  - dab/*/*.yml
 
 targets:
   dev:
